@@ -9,7 +9,9 @@ const completa: Empresa = {
   email: 'contato@example.com',
   site: 'https://example.com',
   logo: { src: '/logo.png', largura: 200, altura: 50 },
+  responsavel: { nome: 'Empresa', cnpj: null },
   textosAprovados: true,
+  politicaAprovada: true,
 };
 
 describe('listarPendencias', () => {
@@ -22,6 +24,8 @@ describe('listarPendencias', () => {
     ['whatsapp', null, 'WhatsApp'],
     ['email', null, 'e-mail institucional'],
     ['site', null, 'domínio'],
+    ['responsavel', null, 'responsável pelos dados (CNPJ ou nome)'],
+    ['politicaAprovada', false, 'aprovação da Política de Privacidade'],
     ['textosAprovados', false, 'aprovação dos textos'],
   ])('aponta %s pendente', (campo, valor, esperado) => {
     expect(listarPendencias({ ...completa, [campo]: valor })).toEqual([esperado]);

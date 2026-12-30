@@ -1,0 +1,46 @@
+---
+import Campo from '@/components/Campo.astro';
+import { contato as c } from '@/content/contato';
+---
+
+<form id="formulario-contato" name="contato" method="POST" action="/contato/obrigado/" data-netlify="true" netlify-honeypot="site-da-empresa">
+  <input type="hidden" name="form-name" value="contato" />
+  <div class="armadilha" aria-hidden="true">
+    <label>Não preencha <input name="site-da-empresa" tabindex="-1" autocomplete="off" /></label>
+  </div>
+  <p>{c.obrigatorios}</p>
+  <div class="campos">
+    <Campo nome="nome" rotulo="Nome" obrigatorio preenchimento="name" />
+    <Campo nome="empresa" rotulo="Empresa" obrigatorio preenchimento="organization" />
+    <Campo nome="cargo" rotulo="Cargo" preenchimento="organization-title" />
+    <Campo nome="segmento" rotulo="Segmento de atuação" />
+    <Campo nome="email" rotulo="E-mail corporativo" tipo="email" preenchimento="email" />
+    <Campo nome="telefone" rotulo="Telefone ou WhatsApp, com DDD" tipo="tel" preenchimento="tel" maximo={20} />
+  </div>
+  <div class="campo">
+    <label for="desafio">Principal desafio da empresa *</label>
+    <select id="desafio" name="desafio" required aria-describedby="erro-desafio">
+      <option value="">Escolha uma opção</option>
+      {c.desafios.map((d) => <option>{d}</option>)}
+    </select>
+    <p class="erro" id="erro-desafio"></p>
+  </div>
+  <div class="campo">
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" name="mensagem" rows="5" maxlength="2000"></textarea>
+  </div>
+  <div class="campo">
+    <div class="aceite">
+      <input id="consentimento" name="consentimento" type="checkbox" value="sim" required aria-describedby="erro-consentimento" />
+      <label for="consentimento">Li a <a href="/privacidade/">Política de Privacidade</a> e concordo com o uso dos meus dados para responder a este contato. *</label>
+    </div>
+    <p class="erro" id="erro-consentimento"></p>
+  </div>
+  <p class="falha" id="falha-envio" role="alert"></p>
+  <button class="botao" type="submit">{c.botao}</button>
+</form>
+<div id="sucesso-envio" class="limite" tabindex="-1" hidden>
+  <h2>{c.sucesso.titulo}</h2>
+  <p>{c.sucesso.texto}</p>
+</div>
+<script src="../scripts/contato.ts"></script>

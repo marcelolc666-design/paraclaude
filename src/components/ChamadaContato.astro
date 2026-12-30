@@ -8,7 +8,7 @@ import { linkWhatsApp } from '@/lib/whatsapp';
   <div class="largura">
     <h2>{inicio.contato.titulo}</h2>
     <div class="botoes">
-      <a class="botao" href="/#contato">{botoes.principal}</a>
+      <a class="botao" href="/contato/">{botoes.principal}</a>
       {empresa.whatsapp && (
         <a class="botao vazado" href={linkWhatsApp(empresa.whatsapp, mensagens.geral)} target="_blank" rel="noopener">{botoes.secundario}</a>
       )}

@@ -6,7 +6,10 @@ export interface Empresa {
   /** Endereço oficial, com https:// */
   site: string | null;
   logo: { src: string; largura: number; altura: number } | null;
+  /** Quem responde pelos dados pessoais, para a Política de Privacidade. */
+  responsavel: { nome: string; cnpj: string | null } | null;
   textosAprovados: boolean;
+  politicaAprovada: boolean;
 }
 
 /** Dados oficiais. `null` indica informação pendente e bloqueia a publicação. */
@@ -17,5 +20,7 @@ export const empresa: Empresa = {
   email: null,
   site: 'https://mlconsultoriaempresarial.com.br',
   logo: { src: '/logo.png', largura: 900, altura: 211 },
-  textosAprovados: false,
+  responsavel: null,
+  textosAprovados: true,
+  politicaAprovada: false,
 };

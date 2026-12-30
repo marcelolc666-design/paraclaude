@@ -1,0 +1,15 @@
+---
+import TopoPagina from '@/components/TopoPagina.astro';
+import { privacidade as c } from '@/content/privacidade';
+import Base from '@/layouts/Base.astro';
+---
+
+<Base {...c.seo}>
+  <TopoPagina titulo={c.titulo} texto={c.texto} />
+  <section class="branca">
+    <div class="largura politica">
+      <p>{c.atualizacao}</p>
+      {c.secoes.map((s) => <><h2>{s.titulo}</h2>{s.textos.map((t) => <p>{t}</p>)}</>)}
+    </div>
+  </section>
+</Base>

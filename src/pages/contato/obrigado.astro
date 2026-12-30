@@ -1,0 +1,10 @@
+---
+import TopoPagina from '@/components/TopoPagina.astro';
+import { contato } from '@/content/contato';
+import Base from '@/layouts/Base.astro';
+---
+
+<Base titulo="Pedido enviado | M.L. Consultoria Empresarial" descricao="Confirmação de envio do formulário." indexar={false}>
+  <TopoPagina titulo={contato.sucesso.titulo} texto={contato.sucesso.texto} />
+  <section class="branca"><div class="largura"><a class="seguir" href="/">Voltar ao início</a></div></section>
+</Base>

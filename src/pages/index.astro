@@ -16,7 +16,7 @@ const { whatsapp, email } = empresa;
         <h1>{inicio.abertura.titulo}</h1>
         <p>{inicio.abertura.texto}</p>
         <div class="botoes">
-          <a class="botao" href="#contato">{botoes.principal}</a>
+          <a class="botao" href="/contato/">{botoes.principal}</a>
           {whatsapp && (
             <a class="botao vazado" href={linkWhatsApp(whatsapp, mensagens.geral)} target="_blank" rel="noopener">{botoes.secundario}</a>
           )}
@@ -59,11 +59,16 @@ const { whatsapp, email } = empresa;
       <h2>{inicio.contato.titulo}</h2>
       <p>{inicio.contato.texto}</p>
       <div class="cartoes">
+        <div>
+          <h3>{inicio.contato.formulario.titulo}</h3>
+          <p>{inicio.contato.formulario.texto}</p>
+          <a class="botao" href="/contato/">{botoes.principal}</a>
+        </div>
         {whatsapp && (
           <div>
             <h3>WhatsApp</h3>
             <p>{formatarWhatsApp(whatsapp)}</p>
-            <a class="botao" href={linkWhatsApp(whatsapp, mensagens.diagnostico)} target="_blank" rel="noopener">{botoes.principal}</a>
+            <a class="botao" href={linkWhatsApp(whatsapp, mensagens.geral)} target="_blank" rel="noopener">{botoes.secundario}</a>
           </div>
         )}
         {email && (

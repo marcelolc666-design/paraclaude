@@ -1,0 +1,28 @@
+---
+import FormularioContato from '@/components/FormularioContato.astro';
+import TopoPagina from '@/components/TopoPagina.astro';
+import { empresa } from '@/config/empresa';
+import { contato as c } from '@/content/contato';
+import { botoes, mensagens } from '@/content/inicio';
+import Base from '@/layouts/Base.astro';
+import { formatarWhatsApp, linkWhatsApp } from '@/lib/whatsapp';
+---
+
+<Base {...c.seo}>
+  <TopoPagina titulo={c.titulo} texto={c.texto} />
+  <section class="branca">
+    <div class="largura contato">
+      <div><FormularioContato /></div>
+      <aside>
+        {empresa.whatsapp && (
+          <>
+            <h2>{c.whatsapp.titulo}</h2>
+            <p>{c.whatsapp.texto}<br />{formatarWhatsApp(empresa.whatsapp)}</p>
+            <a class="botao" href={linkWhatsApp(empresa.whatsapp, mensagens.geral)} target="_blank" rel="noopener">{botoes.secundario}</a>
+          </>
+        )}
+        {empresa.email && <p class="linha-email"><a href={`mailto:${empresa.email}`}>{empresa.email}</a></p>}
+      </aside>
+    </div>
+  </section>
+</Base>

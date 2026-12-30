@@ -29,7 +29,8 @@ export const inicio = {
   },
   contato: {
     titulo: 'Vamos conversar sobre os resultados da sua empresa?',
-    texto: 'Apresente os desafios da sua empresa e conheça nossa abordagem de consultoria.',
+    texto: 'Apresente os desafios da sua empresa e conheça nossa abordagem de consultoria. O diagnóstico é gratuito.',
+    formulario: { titulo: 'Formulário', texto: 'Conte o principal desafio da sua empresa.' },
   },
 };
 
@@ -40,6 +41,5 @@ export const botoes = {
 
 export const mensagens = {
   geral: 'Olá! Vi o site da M.L. Consultoria e quero conversar sobre a minha empresa.',
-  diagnostico: 'Olá! Vi o site da M.L. Consultoria e quero solicitar um diagnóstico para a minha empresa.',
   pac: 'Olá! Vi o PAC no site da M.L. Consultoria e quero conversar sobre o piloto na minha empresa.',
 };

@@ -7,7 +7,7 @@ const ano = new Date().getFullYear();
 
 <footer class="rodape">
   <div class="largura">
-    <p><strong>{empresa.nome}</strong><br />© {ano}. Todos os direitos reservados.</p>
+    <p><strong>{empresa.nome}</strong><br />© {ano}. Todos os direitos reservados.<br /><a href="/privacidade/">Política de Privacidade</a></p>
     <p>
       {empresa.whatsapp && (
         <><a href={linkWhatsApp(empresa.whatsapp, mensagens.geral)} target="_blank" rel="noopener">WhatsApp {formatarWhatsApp(empresa.whatsapp)}</a><br /></>

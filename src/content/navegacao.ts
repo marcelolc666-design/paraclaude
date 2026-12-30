@@ -11,5 +11,5 @@ export const menu: ItemMenu[] = [
   { rotulo: 'Método', href: '/metodo/' },
   { rotulo: 'Segmentos', href: '/segmentos/' },
   { rotulo: 'Programas', href: '/programas/pac/' },
-  { rotulo: 'Contato', href: '/#contato' },
+  { rotulo: 'Contato', href: '/contato/' },
 ];

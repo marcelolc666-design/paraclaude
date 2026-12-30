@@ -7,6 +7,8 @@ export function listarPendencias(empresa: Empresa): string[] {
   if (!empresa.whatsapp) pendencias.push('WhatsApp');
   if (!empresa.email) pendencias.push('e-mail institucional');
   if (!empresa.site) pendencias.push('domínio');
+  if (!empresa.responsavel) pendencias.push('responsável pelos dados (CNPJ ou nome)');
   if (!empresa.textosAprovados) pendencias.push('aprovação dos textos');
+  if (!empresa.politicaAprovada) pendencias.push('aprovação da Política de Privacidade');
   return pendencias;
 }

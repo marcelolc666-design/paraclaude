@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-const paginas = ['/', '/quem-somos/', '/solucoes/', '/metodo/', '/segmentos/', '/programas/pac/'];
+const paginas = ['/', '/quem-somos/', '/solucoes/', '/metodo/', '/segmentos/', '/programas/pac/', '/contato/', '/contato/obrigado/', '/privacidade/'];
 
 for (const caminho of paginas) {
   test(`${caminho} cumpre as regras comuns`, async ({ page }) => {

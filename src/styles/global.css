@@ -94,6 +94,29 @@ section { padding: 84px 0; }
 .limite { margin-top: 40px; padding: 24px 28px; border-left: 4px solid var(--dourado); background: var(--fundo); }
 .limite p { margin: 0; }
 
+.politica > * { max-width: 720px; }
+.politica h2 { margin-top: 40px; font-size: 24px; }
+.contato { display: grid; grid-template-columns: 1.6fr 1fr; gap: 64px; align-items: start; }
+.contato aside { padding: 28px; border-radius: 10px; background: var(--fundo); }
+.contato aside h2 { font-size: 24px; }
+.linha-email { margin: 20px 0 0; overflow-wrap: anywhere; }
+[hidden] { display: none !important; }
+.armadilha { position: absolute; left: -9999px; }
+.campos { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+.campo { margin-bottom: 20px; }
+.campo label { display: block; margin-bottom: 6px; color: var(--marinho); font-weight: 600; font-size: 16px; }
+.campo :is(input:not([type='checkbox']), select, textarea) { width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid #7b8794; border-radius: 6px; background: #fff; color: var(--texto); font: inherit; }
+.campo textarea { display: block; resize: vertical; }
+.campo [aria-invalid='true'] { border-color: #b3261e; }
+.aceite { display: flex; gap: 12px; align-items: flex-start; }
+.aceite input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--verde); }
+.aceite label { margin: 0; color: var(--texto); font-weight: 400; }
+.erro, .falha { margin: 6px 0 0; color: #b3261e; font-size: 15px; font-weight: 600; }
+.falha { margin-bottom: 16px; }
+.erro:empty, .falha:empty { display: none; }
+button.botao { font-family: inherit; cursor: pointer; }
+button.botao:disabled { opacity: 0.6; cursor: wait; }
+
 @media (max-width: 1000px) {
   .menu-computador { display: none; }
   .menu-celular { display: block; position: relative; }
@@ -107,7 +130,7 @@ section { padding: 84px 0; }
 @media (max-width: 860px) {
   section { padding: 58px 0; }
   .marca img { height: 38px; }
-  .abertura .largura, .solucoes article, .pilares, .duas, .etapas { grid-template-columns: 1fr; }
+  .abertura .largura, .solucoes article, .pilares, .duas, .etapas, .contato, .campos { grid-template-columns: 1fr; }
   .abertura .largura { gap: 36px; }
   .solucoes article { gap: 10px; }
   .pilares, .etapas { gap: 28px; }

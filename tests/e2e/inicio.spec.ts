@@ -8,7 +8,7 @@ test('mostra a proposta de valor, os três serviços e os botões', async ({ pag
   await expect(page.getByRole('heading', { level: 1 })).toContainText('rentabilizar melhor');
   await expect(page.locator('.solucoes article')).toHaveCount(3);
   const abertura = page.locator('.abertura');
-  await expect(abertura.getByRole('link', { name: 'Solicite um diagnóstico' })).toHaveAttribute('href', '#contato');
+  await expect(abertura.getByRole('link', { name: 'Solicite um diagnóstico' })).toHaveAttribute('href', '/contato/');
   await expect(abertura.getByRole('link', { name: 'Fale com a M.L.' })).toHaveAttribute('href', /^https:\/\/wa\.me\/\d+\?text=/);
 });
 
@@ -30,9 +30,8 @@ test('o menu funciona', async ({ page }, info) => {
     await expect(menu).not.toHaveAttribute('open');
     await menu.locator('summary').click();
     await menu.getByRole('link', { name: 'Contato' }).click();
-    await expect(menu).not.toHaveAttribute('open');
   } else {
     await page.locator('.menu-computador').getByRole('link', { name: 'Contato' }).click();
   }
-  await expect(page.locator('#contato')).toBeInViewport();
+  await expect(page).toHaveURL(/\/contato\/$/);
 });

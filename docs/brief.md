@@ -69,13 +69,13 @@
 - **Visão:** "Ser reconhecida como uma consultoria empresarial de referência em estratégia comercial e performance, destacando-se pela qualidade técnica, proximidade com os clientes e capacidade de gerar resultados."
 - **Valores:** ética e transparência; compromisso com resultados; inteligência e pensamento estratégico; responsabilidade empresarial; valorização das pessoas; melhoria contínua; relacionamentos de longo prazo.
 
-## 7. Serviços [Sugestão]
+## 7. Serviços [Confirmado em 30/12/2026]
 
 1. **Diagnóstico de rentabilidade:** margens, preços e condições comerciais, perdas e oportunidades; rentabilidade por produto, cliente ou canal, quando os dados permitirem.
 2. **Reestruturação comercial:** avaliação de equipes, revisão de processos e responsabilidades, indicadores de desempenho e estratégias comerciais.
 3. **Inteligência comercial e performance:** análise de indicadores, monitoramento de desempenho, identificação de oportunidades e apoio à decisão.
 
-## 8. Método M.L. 360° [Sugestão]
+## 8. Método M.L. 360° [Confirmado em 30/12/2026]
 
 | Etapa | Descrição |
 |---|---|
@@ -85,8 +85,6 @@
 | 4. Integração operacional | Alinhamento entre gestão, comercial e operação |
 | 5. Execução | Implementação e acompanhamento das ações |
 | 6. Governança | Monitoramento de indicadores e evolução contínua |
-
-**[Observação]** O solicitante precisa confirmar que trabalha assim antes de o método ser publicado como próprio.
 
 ## 9. Contato e conversão [Sugestão]
 
@@ -126,9 +124,9 @@ A tecnologia será definida na etapa de arquitetura.
 ## 13. Pendências
 
 ### Para definir o projeto
-1. O site será construído aqui ou o material será entregue ao marketing ou a uma agência?
-2. Os textos, serviços e o Método M.L. 360° representam a empresa?
-3. Há prazo e orçamento?
+1. ~~O site será construído aqui ou entregue ao marketing?~~ **Construído aqui** (30/12/2026)
+2. ~~Os serviços e o Método M.L. 360° representam a empresa?~~ **Sim** (30/12/2026). Os textos ainda passam por revisão final.
+3. Há prazo e orçamento? Sem resposta; o PRD segue sem data fixa.
 
 ### Para publicar
 4. Arquivo da logomarca
@@ -141,6 +139,6 @@ A tecnologia será definida na etapa de arquitetura.
 
 ## Próximos passos
 
-1. Revisar este briefing e responder às pendências 1 a 3
-2. Elaborar o PRD (`docs/prd.md`)
+1. ~~Revisar as pendências 1 e 2~~
+2. Revisar o PRD (`docs/prd.md`)
 3. Definir arquitetura e stories, e então desenvolver

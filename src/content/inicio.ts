@@ -20,7 +20,13 @@ export const inicio = {
       { titulo: 'Inteligência de dados', texto: 'Indicadores e informações para apoiar decisões empresariais.' },
     ],
   },
-  solucoes: { titulo: 'Soluções para melhorar a gestão e a rentabilidade.' },
+  solucoes: { titulo: 'Soluções para melhorar a gestão e a rentabilidade.', link: 'Conhecer as soluções' },
+  pac: {
+    titulo: 'Para RH e saúde ocupacional: PAC',
+    texto:
+      'O Programa de Acolhimento ao Colaborador está em fase piloto. A proposta é que a pessoa possa pedir ajuda com o álcool sem dizer o nome, e que a empresa acompanhe só números gerais.',
+    link: 'Conhecer o PAC',
+  },
   contato: {
     titulo: 'Vamos conversar sobre os resultados da sua empresa?',
     texto: 'Apresente os desafios da sua empresa e conheça nossa abordagem de consultoria.',
@@ -35,4 +41,5 @@ export const botoes = {
 export const mensagens = {
   geral: 'Olá! Vi o site da M.L. Consultoria e quero conversar sobre a minha empresa.',
   diagnostico: 'Olá! Vi o site da M.L. Consultoria e quero solicitar um diagnóstico para a minha empresa.',
+  pac: 'Olá! Vi o PAC no site da M.L. Consultoria e quero conversar sobre o piloto na minha empresa.',
 };

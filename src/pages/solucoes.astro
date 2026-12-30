@@ -1,0 +1,25 @@
+---
+import ChamadaContato from '@/components/ChamadaContato.astro';
+import ListaSolucoes from '@/components/ListaSolucoes.astro';
+import TopoPagina from '@/components/TopoPagina.astro';
+import Base from '@/layouts/Base.astro';
+import { paginaSolucoes as c } from '@/content/solucoes';
+---
+
+<Base {...c.seo}>
+  <TopoPagina titulo={c.titulo} texto={c.texto} />
+  <section>
+    <div class="largura">
+      <h2>O que fazemos</h2>
+      <ListaSolucoes />
+    </div>
+  </section>
+  <section class="branca">
+    <div class="largura">
+      <h2>{c.metodo.titulo}</h2>
+      <p class="apoio">{c.metodo.texto}</p>
+      <a class="seguir" href="/metodo/">{c.metodo.link}</a>
+    </div>
+  </section>
+  <ChamadaContato />
+</Base>

@@ -1,0 +1,12 @@
+---
+interface Props { titulo: string; texto: string; aviso?: string }
+const { titulo, texto, aviso } = Astro.props;
+---
+
+<section class="escura topo">
+  <div class="largura">
+    <h1>{titulo}</h1>
+    <p>{texto}</p>
+    {aviso && <p class="aviso">{aviso}</p>}
+  </div>
+</section>

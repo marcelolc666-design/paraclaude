@@ -15,7 +15,7 @@ export const empresa: Empresa = {
   localidade: 'São Paulo, SP. Atendimento em todo o Brasil.',
   whatsapp: '5511958246333',
   email: null,
-  site: null,
+  site: 'https://mlconsultoriaempresarial.com.br',
   logo: { src: '/logo.png', largura: 900, altura: 211 },
   textosAprovados: false,
 };

@@ -1,0 +1,9 @@
+---
+import { solucoes } from '@/content/solucoes';
+---
+
+<div class="solucoes">
+  {solucoes.map((solucao) => (
+    <article><h3>{solucao.titulo}</h3><ul>{solucao.itens.map((item) => <li>{item}</li>)}</ul></article>
+  ))}
+</div>

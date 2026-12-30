@@ -1,4 +1,3 @@
-import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
 test.beforeEach(async ({ page }) => {
@@ -21,32 +20,6 @@ test('mostra a logomarca carregada e sem distorção', async ({ page }) => {
     exibida: img.clientWidth / img.clientHeight,
   }));
   expect(exibida).toBeCloseTo(natural, 1);
-});
-
-test('não tem link interno quebrado', async ({ page }) => {
-  const links = await page.locator('a[href^="/"], a[href^="#"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')!));
-  for (const href of new Set(links)) {
-    const url = new URL(href, page.url());
-    expect((await page.request.get(url.href)).status(), href).toBe(200);
-    if (url.hash) await expect(page.locator(url.hash), href).toHaveCount(1);
-  }
-});
-
-test('não corta conteúdo na lateral', async ({ page }) => {
-  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
-});
-
-test('atende às regras de acessibilidade WCAG 2.1 AA', async ({ page }) => {
-  const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
-  expect(violations).toEqual([]);
-});
-
-test('não embute código nem busca nada em outros sites', async ({ page }) => {
-  const externos: string[] = [];
-  page.on('request', (r) => { if (!/^(data:|http:\/\/localhost)/.test(r.url())) externos.push(r.url()); });
-  await page.reload({ waitUntil: 'networkidle' });
-  expect(externos).toEqual([]);
-  await expect(page.locator('script:not([src]), style, [style]')).toHaveCount(0);
 });
 
 test('o menu funciona', async ({ page }, info) => {

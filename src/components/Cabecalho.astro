@@ -7,12 +7,12 @@ import { menu } from '@/content/navegacao';
   <div class="largura">
     <Marca />
     <nav class="menu-computador" aria-label="Principal">
-      {menu.map((item) => <a href={item.href}>{item.rotulo}</a>)}
+      {menu.map((item) => <a href={item.href} aria-current={item.href === Astro.url.pathname ? 'page' : undefined}>{item.rotulo}</a>)}
     </nav>
     <details class="menu-celular">
       <summary>Menu</summary>
       <nav aria-label="Principal">
-        {menu.map((item) => <a href={item.href}>{item.rotulo}</a>)}
+        {menu.map((item) => <a href={item.href} aria-current={item.href === Astro.url.pathname ? 'page' : undefined}>{item.rotulo}</a>)}
       </nav>
     </details>
   </div>

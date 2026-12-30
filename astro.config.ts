@@ -4,6 +4,7 @@ import { listarPendencias } from './src/lib/publicacao';
 
 export default defineConfig({
   site: empresa.site ?? undefined,
+  trailingSlash: 'always',
   // Arquivos separados permitem uma política de segurança sem código embutido.
   build: { inlineStylesheets: 'never' },
   vite: { build: { assetsInlineLimit: 0 } },

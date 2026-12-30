@@ -1,0 +1,25 @@
+---
+import ChamadaContato from '@/components/ChamadaContato.astro';
+import TopoPagina from '@/components/TopoPagina.astro';
+import Base from '@/layouts/Base.astro';
+import { paginaSegmentos as c, segmentos } from '@/content/segmentos';
+---
+
+<Base {...c.seo}>
+  <TopoPagina titulo={c.titulo} texto={c.texto} />
+  {segmentos.map((s) => (
+    <section class="branca">
+      <div class="largura duas">
+        <div>
+          <h2>{s.titulo}</h2>
+          {s.paragrafos.map((p) => <p>{p}</p>)}
+        </div>
+        <div>
+          <h3>{c.tituloDesafios}</h3>
+          <ul>{s.desafios.map((d) => <li>{d}</li>)}</ul>
+        </div>
+      </div>
+    </section>
+  ))}
+  <ChamadaContato />
+</Base>

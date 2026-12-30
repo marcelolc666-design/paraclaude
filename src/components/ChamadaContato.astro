@@ -1,0 +1,17 @@
+---
+import { empresa } from '@/config/empresa';
+import { botoes, inicio, mensagens } from '@/content/inicio';
+import { linkWhatsApp } from '@/lib/whatsapp';
+---
+
+<section class="escura faixa">
+  <div class="largura">
+    <h2>{inicio.contato.titulo}</h2>
+    <div class="botoes">
+      <a class="botao" href="/#contato">{botoes.principal}</a>
+      {empresa.whatsapp && (
+        <a class="botao vazado" href={linkWhatsApp(empresa.whatsapp, mensagens.geral)} target="_blank" rel="noopener">{botoes.secundario}</a>
+      )}
+    </div>
+  </div>
+</section>

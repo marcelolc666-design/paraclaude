@@ -1,9 +1,9 @@
 ---
 import DesenhoMargem from '@/components/DesenhoMargem.astro';
+import ListaSolucoes from '@/components/ListaSolucoes.astro';
 import Base from '@/layouts/Base.astro';
 import { empresa } from '@/config/empresa';
 import { botoes, inicio, mensagens } from '@/content/inicio';
-import { solucoes } from '@/content/solucoes';
 import { formatarWhatsApp, linkWhatsApp } from '@/lib/whatsapp';
 
 const { whatsapp, email } = empresa;
@@ -41,11 +41,16 @@ const { whatsapp, email } = empresa;
   <section id="solucoes">
     <div class="largura">
       <h2>{inicio.solucoes.titulo}</h2>
-      <div class="solucoes">
-        {solucoes.map((solucao) => (
-          <article><h3>{solucao.titulo}</h3><ul>{solucao.itens.map((item) => <li>{item}</li>)}</ul></article>
-        ))}
-      </div>
+      <ListaSolucoes />
+      <a class="seguir" href="/solucoes/">{inicio.solucoes.link}</a>
+    </div>
+  </section>
+
+  <section class="branca">
+    <div class="largura">
+      <h2>{inicio.pac.titulo}</h2>
+      <p class="apoio">{inicio.pac.texto}</p>
+      <a class="seguir" href="/programas/pac/">{inicio.pac.link}</a>
     </div>
   </section>
 

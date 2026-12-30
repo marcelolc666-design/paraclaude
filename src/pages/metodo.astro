@@ -1,0 +1,20 @@
+---
+import ChamadaContato from '@/components/ChamadaContato.astro';
+import TopoPagina from '@/components/TopoPagina.astro';
+import Base from '@/layouts/Base.astro';
+import { metodo as c } from '@/content/metodo';
+---
+
+<Base {...c.seo}>
+  <TopoPagina titulo={c.titulo} texto={c.texto} />
+  <section class="branca">
+    <div class="largura">
+      <h2>{c.subtitulo}</h2>
+      <ol class="etapas" role="list">
+        {c.etapas.map((e) => <li><h3>{e.titulo}</h3><p>{e.texto}</p></li>)}
+      </ol>
+      <div class="limite"><p>{c.conceito}</p></div>
+    </div>
+  </section>
+  <ChamadaContato />
+</Base>

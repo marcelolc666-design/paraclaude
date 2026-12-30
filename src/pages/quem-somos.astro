@@ -1,0 +1,24 @@
+---
+import ChamadaContato from '@/components/ChamadaContato.astro';
+import TopoPagina from '@/components/TopoPagina.astro';
+import Base from '@/layouts/Base.astro';
+import { quemSomos as c } from '@/content/quem-somos';
+---
+
+<Base {...c.seo}>
+  <TopoPagina titulo={c.titulo} texto={c.texto} />
+  <section class="branca">
+    <div class="largura duas">
+      <div>
+        <h2>{c.apresentacao.titulo}</h2>
+        {c.apresentacao.paragrafos.map((p) => <p>{p}</p>)}
+      </div>
+      <dl class="definicoes">
+        {c.definicoes.map((d) => <><dt>{d.termo}</dt><dd>{d.texto}</dd></>)}
+        <dt>{c.valores.titulo}</dt>
+        <dd><ul>{c.valores.itens.map((v) => <li>{v}</li>)}</ul></dd>
+      </dl>
+    </div>
+  </section>
+  <ChamadaContato />
+</Base>

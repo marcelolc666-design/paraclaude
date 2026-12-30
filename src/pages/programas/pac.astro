@@ -1,0 +1,46 @@
+---
+import TopoPagina from '@/components/TopoPagina.astro';
+import { empresa } from '@/config/empresa';
+import { mensagens } from '@/content/inicio';
+import { pac as c } from '@/content/pac';
+import Base from '@/layouts/Base.astro';
+import { linkWhatsApp } from '@/lib/whatsapp';
+---
+
+<Base {...c.seo}>
+  <TopoPagina titulo={c.titulo} texto={c.texto} aviso={c.aviso} />
+  <section class="branca">
+    <div class="largura">
+      <h2>{c.sigilo.titulo}</h2>
+      <div class="duas">
+        {[c.sigilo.ve, c.sigilo.naoVe].map((lista) => (
+          <div><h3>{lista.titulo}</h3><ul>{lista.itens.map((i) => <li>{i}</li>)}</ul></div>
+        ))}
+      </div>
+      <div class="limite"><h3>{c.sigilo.limite.titulo}</h3><p>{c.sigilo.limite.texto}</p></div>
+    </div>
+  </section>
+  <section>
+    <div class="largura duas">
+      <div>
+        <h2>{c.programa.titulo}</h2>
+        <ul>{c.programa.itens.map((i) => <li>{i}</li>)}</ul>
+      </div>
+      <div><h3>{c.programa.limiteTitulo}</h3><p>{c.programa.limite}</p></div>
+    </div>
+  </section>
+  <section class="branca faixa">
+    <div class="largura"><h2>{c.ajuda.titulo}</h2><p class="apoio">{c.ajuda.texto}</p></div>
+  </section>
+  <section class="escura faixa">
+    <div class="largura">
+      <h2>{c.chamada.titulo}</h2>
+      <div class="botoes">
+        {empresa.whatsapp && (
+          <a class="botao" href={linkWhatsApp(empresa.whatsapp, mensagens.pac)} target="_blank" rel="noopener">{c.chamada.botao}</a>
+        )}
+        <a class="botao vazado" href={c.chamada.paginaCompleta.href} target="_blank" rel="noopener">{c.chamada.paginaCompleta.rotulo}</a>
+      </div>
+    </div>
+  </section>
+</Base>

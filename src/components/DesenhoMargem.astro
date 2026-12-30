@@ -1,0 +1,23 @@
+---
+interface Props { legenda: string }
+const { legenda } = Astro.props;
+---
+
+<figure class="desenho">
+  <svg viewBox="0 0 440 310" role="img" aria-label="Do preço de tabela saem descontos, impostos e custos. O que sobra é a margem.">
+    <rect class="total" x="150" y="20" width="280" height="38" rx="3"></rect>
+    <g class="saida">
+      <rect x="376" y="78" width="54" height="38" rx="3"></rect>
+      <rect x="300" y="136" width="76" height="38" rx="3"></rect>
+      <rect x="196" y="194" width="104" height="38" rx="3"></rect>
+    </g>
+    <rect class="margem" x="150" y="252" width="46" height="38" rx="3"></rect>
+    <path class="guia" d="M376 116v20M300 174v20M196 232v20M150 58v194"></path>
+    <text x="0" y="44">Preço de tabela</text>
+    <text x="0" y="102">Descontos</text>
+    <text x="0" y="160">Impostos</text>
+    <text x="0" y="218">Custos</text>
+    <text class="destaque" x="0" y="277">Margem</text>
+  </svg>
+  <figcaption>{legenda}</figcaption>
+</figure>

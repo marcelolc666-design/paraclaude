@@ -1,0 +1,20 @@
+---
+import Marca from '@/components/Marca.astro';
+import { menu } from '@/content/navegacao';
+---
+
+<header class="cabecalho">
+  <div class="largura">
+    <Marca />
+    <nav class="menu-computador" aria-label="Principal">
+      {menu.map((item) => <a href={item.href}>{item.rotulo}</a>)}
+    </nav>
+    <details class="menu-celular">
+      <summary>Menu</summary>
+      <nav aria-label="Principal">
+        {menu.map((item) => <a href={item.href}>{item.rotulo}</a>)}
+      </nav>
+    </details>
+  </div>
+</header>
+<script src="../scripts/menu.ts"></script>

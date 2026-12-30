@@ -1,6 +1,6 @@
 # Arquitetura: site institucional da M.L. Consultoria Empresarial
 
-> **Status:** rascunho para aprovação · **Data:** 30/12/2026 · **Base:** `docs/prd.md` (aprovado)
+> **Status:** aprovado em 30/12/2026 · **Data:** 30/12/2026 · **Base:** `docs/prd.md` (aprovado)
 >
 > Este repositório é público. Não registrar aqui e-mail pessoal, preços, dados de clientes nem domínio ainda não registrado.
 
@@ -59,7 +59,7 @@ tests/            # unit/ e e2e/
 | `/solucoes` | Soluções |
 | `/metodo` | Método M.L. 360° |
 | `/segmentos` | Segmentos atendidos |
-| `/programas/pac` | PAC (proposta da seção 6) |
+| `/programas/pac` | PAC (seção 6) |
 | `/contato` | Contato |
 | `/privacidade` | Política de Privacidade |
 
@@ -78,7 +78,7 @@ Valores extraídos da versão 2:
 
 A logomarca é a mesma do PAC, sem "Inteligência de Dados". O termo continua nos textos do site.
 
-## 6. PAC no site [Proposta]
+## 6. PAC no site [Aprovado]
 
 **É possível e recomendado, em página própria e separado dos serviços de rentabilidade.**
 

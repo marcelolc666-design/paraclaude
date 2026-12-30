@@ -1,0 +1,75 @@
+---
+import DesenhoMargem from '@/components/DesenhoMargem.astro';
+import Base from '@/layouts/Base.astro';
+import { empresa } from '@/config/empresa';
+import { botoes, inicio, mensagens } from '@/content/inicio';
+import { solucoes } from '@/content/solucoes';
+import { formatarWhatsApp, linkWhatsApp } from '@/lib/whatsapp';
+
+const { whatsapp, email } = empresa;
+---
+
+<Base titulo={inicio.seo.titulo} descricao={inicio.seo.descricao}>
+  <section class="escura abertura">
+    <div class="largura">
+      <div>
+        <h1>{inicio.abertura.titulo}</h1>
+        <p>{inicio.abertura.texto}</p>
+        <div class="botoes">
+          <a class="botao" href="#contato">{botoes.principal}</a>
+          {whatsapp && (
+            <a class="botao vazado" href={linkWhatsApp(whatsapp, mensagens.geral)} target="_blank" rel="noopener">{botoes.secundario}</a>
+          )}
+        </div>
+      </div>
+      <DesenhoMargem legenda={inicio.abertura.legenda} />
+    </div>
+  </section>
+
+  <section class="branca">
+    <div class="largura">
+      <h2>{inicio.pilares.titulo}</h2>
+      <p class="apoio">{inicio.pilares.texto}</p>
+      <div class="pilares">
+        {inicio.pilares.itens.map((pilar) => (
+          <div><h3>{pilar.titulo}</h3><p>{pilar.texto}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section id="solucoes">
+    <div class="largura">
+      <h2>{inicio.solucoes.titulo}</h2>
+      <div class="solucoes">
+        {solucoes.map((solucao) => (
+          <article><h3>{solucao.titulo}</h3><ul>{solucao.itens.map((item) => <li>{item}</li>)}</ul></article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="escura" id="contato">
+    <div class="largura">
+      <h2>{inicio.contato.titulo}</h2>
+      <p>{inicio.contato.texto}</p>
+      <div class="cartoes">
+        {whatsapp && (
+          <div>
+            <h3>WhatsApp</h3>
+            <p>{formatarWhatsApp(whatsapp)}</p>
+            <a class="botao" href={linkWhatsApp(whatsapp, mensagens.diagnostico)} target="_blank" rel="noopener">{botoes.principal}</a>
+          </div>
+        )}
+        {email && (
+          <div>
+            <h3>E-mail</h3>
+            <p>{email}</p>
+            <a class="botao" href={`mailto:${email}`}>Enviar e-mail</a>
+          </div>
+        )}
+      </div>
+      <p>{empresa.localidade}</p>
+    </div>
+  </section>
+</Base>

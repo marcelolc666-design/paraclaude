@@ -1,6 +1,6 @@
 # PRD: site institucional da M.L. Consultoria Empresarial
 
-> **Status:** aprovado em 30/12/2026, exceto FR16 (PAC), em avaliação · **Fonte:** `docs/brief.md`
+> **Status:** aprovado em 30/12/2026, incluindo o PAC (FR16) · **Fonte:** `docs/brief.md`
 >
 > **[P]** marca uma proposta feita neste PRD, que não veio do briefing e precisa da sua aprovação.
 
@@ -19,7 +19,7 @@ A M.L. Consultoria Empresarial atua em estratégia comercial, rentabilidade e in
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 30/12/2026 | 0.1 | Primeira versão | PM (Claude) |
-| 30/12/2026 | 1.0 | PRD aprovado; proposta de incluir o PAC (FR16) | PM (Claude) |
+| 30/12/2026 | 1.0 | PRD aprovado; inclusão do PAC aprovada (FR16) | PM (Claude) |
 
 ## 2. Requisitos
 
@@ -39,7 +39,7 @@ A M.L. Consultoria Empresarial atua em estratégia comercial, rentabilidade e in
 - **FR13:** O formulário tem proteção contra envios automáticos. **[P]**
 - **FR14:** O site mede visitas, envios de formulário e cliques no WhatsApp com o Google Analytics 4, somente após o visitante aceitar os cookies de medição. **[P]** (a exigência de aceite)
 - **FR15:** Cada página tem título e descrição próprios para o Google, e o site oferece sitemap e é compatível com o Search Console.
-- **FR16 (em avaliação):** O site apresenta o PAC, Programa de Acolhimento ao Colaborador, em página própria voltada a empresas, conforme as regras da seção 6 de `docs/architecture.md`.
+- **FR16:** O site apresenta o PAC, Programa de Acolhimento ao Colaborador, em página própria voltada a empresas, conforme as regras da seção 6 de `docs/architecture.md`.
 
 ### Não funcionais
 - **NFR1:** Funciona em celular, tablet e computador.
@@ -110,7 +110,7 @@ Como gestor da indústria de alimentos, quero ver que a M.L. conhece meus desafi
 1. A página trata de preços, rentabilidade, clientes, canais e eficiência na indústria de alimentos.
 2. Um novo segmento pode ser incluído só com conteúdo.
 
-**1.5 Página do PAC (em avaliação, depende de FR16)**
+**1.5 Página do PAC**
 Como responsável por RH ou saúde ocupacional, quero conhecer o PAC, para avaliar se serve à minha empresa.
 1. A página e a faixa no Início cumprem as regras da seção 6 da arquitetura.
 2. O botão abre o WhatsApp com mensagem própria sobre o PAC.

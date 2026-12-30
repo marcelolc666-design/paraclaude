@@ -1,0 +1,8 @@
+---
+import { empresa } from '@/config/empresa';
+const { logo, nome } = empresa;
+---
+
+<a class="marca" href="/">
+  {logo ? <img src={logo.src} width={logo.largura} height={logo.altura} alt={nome} /> : <span>{nome}</span>}
+</a>

@@ -13,6 +13,16 @@ test('mostra a proposta de valor, os três serviços e os botões', async ({ pag
   await expect(abertura.getByRole('link', { name: 'Fale com a M.L.' })).toHaveAttribute('href', /^https:\/\/wa\.me\/\d+\?text=/);
 });
 
+test('mostra a logomarca carregada e sem distorção', async ({ page }) => {
+  const logo = page.getByRole('img', { name: 'M.L. Consultoria Empresarial' });
+  await expect(logo).toBeVisible();
+  const { natural, exibida } = await logo.evaluate((img: HTMLImageElement) => ({
+    natural: img.naturalWidth / img.naturalHeight,
+    exibida: img.clientWidth / img.clientHeight,
+  }));
+  expect(exibida).toBeCloseTo(natural, 1);
+});
+
 test('não tem link interno quebrado', async ({ page }) => {
   const links = await page.locator('a[href^="/"], a[href^="#"]').evaluateAll((as) => as.map((a) => a.getAttribute('href')!));
   for (const href of new Set(links)) {

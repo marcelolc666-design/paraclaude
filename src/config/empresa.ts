@@ -16,6 +16,6 @@ export const empresa: Empresa = {
   whatsapp: '5511958246333',
   email: null,
   site: null,
-  logo: null,
+  logo: { src: '/logo.png', largura: 900, altura: 211 },
   textosAprovados: false,
 };

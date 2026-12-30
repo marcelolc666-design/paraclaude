@@ -24,7 +24,7 @@ h1, h2, h3 { color: var(--marinho); font-weight: 700; text-wrap: balance; }
 h1 { margin: 0 0 20px; font-size: clamp(33px, 4.4vw, 52px); line-height: 1.12; letter-spacing: -0.02em; }
 h2 { margin: 0 0 16px; font-size: clamp(27px, 3vw, 38px); line-height: 1.18; letter-spacing: -0.01em; }
 h3 { margin: 0 0 8px; font-size: 20px; line-height: 1.3; }
-p { margin: 0 0 16px; text-wrap: pretty; }
+p { margin: 0 0 16px; text-wrap: pretty; overflow-wrap: anywhere; }
 ul { margin: 0; padding-left: 20px; }
 li { margin-bottom: 8px; }
 li::marker { color: var(--verde); }
@@ -70,7 +70,9 @@ section { padding: 84px 0; }
 .solucoes h3 { font-size: 23px; }
 
 .cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin: 32px 0 24px; }
-.cartoes > div { max-width: 550px; padding: 28px; border-radius: 10px; background: #fff; color: var(--texto); }
+.cartoes > div { min-width: 0; max-width: 550px; padding: 28px; border-radius: 10px; background: #fff; color: var(--texto); }
+
+.email { font-size: 0.9em; }
 
 .rodape { padding: 36px 0; background: var(--marinho-escuro); color: #c6d4de; font-size: 15px; }
 .rodape .largura { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }

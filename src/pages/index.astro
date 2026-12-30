@@ -1,5 +1,6 @@
 ---
 import DesenhoMargem from '@/components/DesenhoMargem.astro';
+import Email from '@/components/Email.astro';
 import ListaSolucoes from '@/components/ListaSolucoes.astro';
 import Base from '@/layouts/Base.astro';
 import { empresa } from '@/config/empresa';
@@ -74,7 +75,7 @@ const { whatsapp, email } = empresa;
         {email && (
           <div>
             <h3>E-mail</h3>
-            <p>{email}</p>
+            <p><Email endereco={email} /></p>
             <a class="botao" href={`mailto:${email}`}>Enviar e-mail</a>
           </div>
         )}

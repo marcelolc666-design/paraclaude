@@ -1,0 +1,6 @@
+---
+interface Props { endereco: string }
+const [usuario, dominio] = Astro.props.endereco.split('@');
+---
+
+<span class="email">{usuario}@<wbr />{dominio}</span>

@@ -35,6 +35,17 @@ test('cada página tem título e descrição próprios', async ({ request }) => 
   }
 });
 
+test('o texto não vaza dos cartões', async ({ page }) => {
+  for (const [caminho, seletor] of [['/', '.cartoes > div'], ['/contato/', '.contato aside']] as const) {
+    await page.goto(caminho);
+    const sobras = await page.locator(seletor).evaluateAll((cs) => cs.map((c) => c.scrollWidth - c.clientWidth));
+    expect(sobras.length).toBeGreaterThan(0);
+    expect(Math.max(...sobras), caminho).toBeLessThanOrEqual(0);
+    const linhas = await page.locator(`${seletor} .email`).evaluate((e) => new Set([...e.getClientRects()].map((r) => Math.round(r.top))).size);
+    expect(linhas, 'linhas do e-mail').toBeLessThanOrEqual(2);
+  }
+});
+
 test('o menu cabe em telas intermediárias', async ({ page }) => {
   for (const largura of [768, 1001]) {
     await page.setViewportSize({ width: largura, height: 800 });

@@ -95,7 +95,7 @@
 **[Observações]**
 - Na página inicial, a conversa usa outros botões: "Conheça nossas soluções" e "Fale com um especialista". Convém padronizar.
 - Oito campos podem desestimular o contato. Proposta: tornar obrigatórios só nome, empresa, um meio de contato e o desafio.
-- Falta definir se o diagnóstico é gratuito ou pago e quem responde aos contatos, em que prazo.
+- Definido em 30/12/2026: a primeira conversa é gratuita; o diagnóstico é pago e não é cobrado se o cliente fechar o projeto. Falta definir quem responde aos contatos e em que prazo.
 
 ## 10. Identidade visual [Sugestão]
 

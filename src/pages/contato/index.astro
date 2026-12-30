@@ -12,7 +12,10 @@ import { formatarWhatsApp, linkWhatsApp } from '@/lib/whatsapp';
   <TopoPagina titulo={c.titulo} texto={c.texto} />
   <section class="branca">
     <div class="largura contato">
-      <div><FormularioContato /></div>
+      <div>
+        <div class="limite condicao"><p>{c.condicao}</p></div>
+        <FormularioContato />
+      </div>
       <aside>
         {empresa.whatsapp && (
           <>

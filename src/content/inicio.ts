@@ -29,7 +29,7 @@ export const inicio = {
   },
   contato: {
     titulo: 'Vamos conversar sobre os resultados da sua empresa?',
-    texto: 'Apresente os desafios da sua empresa e conheça nossa abordagem de consultoria. O diagnóstico é gratuito.',
+    texto: 'Apresente os desafios da sua empresa e conheça nossa abordagem de consultoria. A primeira conversa é gratuita.',
     formulario: { titulo: 'Formulário', texto: 'Conte o principal desafio da sua empresa.' },
   },
 };

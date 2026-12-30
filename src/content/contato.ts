@@ -1,10 +1,11 @@
 export const contato = {
   seo: {
-    titulo: 'Contato e diagnóstico gratuito | M.L. Consultoria Empresarial',
-    descricao: 'Solicite um diagnóstico gratuito ou fale com a M.L. Consultoria Empresarial pelo WhatsApp.',
+    titulo: 'Contato e diagnóstico | M.L. Consultoria Empresarial',
+    descricao: 'Solicite um diagnóstico ou fale com a M.L. Consultoria Empresarial. A primeira conversa é gratuita.',
   },
   titulo: 'Solicite um diagnóstico.',
-  texto: 'O diagnóstico é gratuito. Conte o principal desafio da sua empresa e a M.L. entra em contato com você.',
+  texto: 'Conte o principal desafio da sua empresa e a M.L. entra em contato com você. A primeira conversa é gratuita.',
+  condicao: 'O diagnóstico é um serviço pago, com valor combinado antes de começar. Se você fechar o projeto com a M.L., ele não é cobrado.',
   obrigatorios: 'Campos com * são obrigatórios. Informe e-mail, telefone ou os dois.',
   desafios: ['Margem e rentabilidade', 'Preços e condições comerciais', 'Estrutura e equipe comercial', 'Indicadores e tomada de decisão', 'Outro'],
   botao: 'Enviar pedido',

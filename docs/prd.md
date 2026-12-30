@@ -149,7 +149,7 @@ Como M.L., quero o site no ar no meu domínio, para divulgá-lo.
 | Arquivo da logomarca, a mesma do PAC | Visual final (1.1) |
 | Fotografias | Visual final (épico 1) |
 | WhatsApp, e-mail e endereço ou cidade | Contato (2.2) e publicação |
-| O diagnóstico é gratuito ou pago? Quem responde, e em que prazo? | Texto do formulário (2.2) |
+| Quem responde aos contatos, e em que prazo? | Texto do formulário (2.2) |
 | Abrangência de atendimento | Textos finais |
 | Domínio e hospedagem | Publicação (2.4) |
 | Prazo, orçamento e meta de contatos por mês | Planejamento; não bloqueiam o início |

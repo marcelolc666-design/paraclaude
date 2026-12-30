@@ -93,6 +93,7 @@ section { padding: 84px 0; }
 .faixa { padding: 64px 0; }
 .limite { margin-top: 40px; padding: 24px 28px; border-left: 4px solid var(--dourado); background: var(--fundo); }
 .limite p { margin: 0; }
+.condicao { margin: 0 0 28px; }
 
 .politica > * { max-width: 720px; }
 .politica h2 { margin-top: 40px; font-size: 24px; }

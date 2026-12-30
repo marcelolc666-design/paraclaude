@@ -72,3 +72,13 @@ test('o formulário está pronto para a Netlify e não trata do PAC', async ({ p
   await expect(form).toHaveAttribute('netlify-honeypot', 'site-da-empresa');
   expect(await form.innerText()).not.toMatch(/PAC|álcool/i);
 });
+
+test('informa corretamente o que é gratuito', async ({ page }) => {
+  for (const caminho of ['/', '/contato/']) {
+    await page.goto(caminho);
+    const texto = await page.locator('main').innerText();
+    expect(texto).toContain('A primeira conversa é gratuita');
+    expect(texto).not.toMatch(/diagnóstico (é )?gratuito/i);
+  }
+  await expect(page.locator('.condicao')).toContainText('serviço pago');
+});
